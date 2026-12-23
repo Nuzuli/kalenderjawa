@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalenderjawa"
+version = "0.1.0"
+description = "Weton, pasaran, dan neptu dari tanggal Masehi, offline, tanpa dependensi."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Zainal Nuzuli"}]
+
+[project.scripts]
+kalenderjawa = "kalenderjawa.cli:main"
+
+[tool.setuptools]
+packages = ["kalenderjawa"]
