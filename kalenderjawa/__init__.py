@@ -7,7 +7,7 @@ Legi -> Pahing -> Pon -> Wage -> Kliwon.
 
 from datetime import date, timedelta
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
 NEPTU_HARI = {"Senin": 4, "Selasa": 3, "Rabu": 7, "Kamis": 8,
